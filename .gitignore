@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.matplotlib/
+logs/
+
+instance/*.sqlite3
+instance/*.sqlite3-journal
+data/uploads/*
+models/*.joblib
+app/static/plots/*.png
+app/static/reports/*.pdf
+
+!.gitkeep
